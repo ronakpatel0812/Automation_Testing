@@ -1,0 +1,4 @@
+[settings]
+url = "https://demowebshop.tricentis.com/"
+db_server = "localhost"
+master_database = "master_db"
